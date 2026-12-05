@@ -69,7 +69,7 @@ STEP 13: Switch to the Drawing workspace and create the drawing in ISO standard 
 
 
 ## INPUT:
-<img width="927" height="687" alt="image" src="https://github.com/user-attachments/assets/62d9e03f-039b-4969-89d0-550caad4eb7b" />
+<img width="1075" height="725" alt="image" src="https://github.com/user-attachments/assets/12d0f57b-7279-4a18-8dc7-9a28f67fecd9" />
 
 ## OUTPUT:
 
